@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+sou+Izavan+Correia+%F0%9F%91%8B;Doutorando+em+Biometria+e+Estat%C3%ADstica+Aplicada;Mestre+em+Inform%C3%A1tica+Aplicada;T%C3%A9cnico+em+Eletr%C3%B4nica+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00B4D8&center=true&vCenter=true&width=750&lines=Ol%C3%A1%2C+sou+Izavan+Correia+%F0%9F%91%8B;Doutorando+em+Biometria+e+Estat%C3%ADstica+Aplicada;Mestre+em+Inform%C3%A1tica+Aplicada;Graduado+em+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;T%C3%A9cnico+em+Eletr%C3%B4nica+%E2%9A%A1" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -68,11 +68,6 @@ Pesquisador e desenvolvedor com formação multidisciplinar, atuando na interse�
   <a href="https://github.com/IzavanCorreia/DSPPUDNN-Article">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=IzavanCorreia&repo=DSPPUDNN-Article&theme=tokyonight" />
   </a>
-  <a href="https://github.com/IzavanCorreia/PESC">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IzavanCorreia&repo=PESC&theme=tokyonight" />
-  </a>
-</p>
-<p align="center">
   <a href="https://github.com/IzavanCorreia/InvestiDor">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=IzavanCorreia&repo=InvestiDor&theme=tokyonight" />
   </a>
