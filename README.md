@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+sou+Izavan+Correia+%F0%9F%91%8B;Doutorando+em+Biometria;Mestre+em+Inform%C3%A1tica+Aplicada;T%C3%A9cnico+em+Eletr%C3%B4nica+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+sou+Izavan+Correia+%F0%9F%91%8B;Doutorando+em+Biometria+e+Estat%C3%ADstica+Aplicada;Mestre+em+Inform%C3%A1tica+Aplicada;T%C3%A9cnico+em+Eletr%C3%B4nica+%E2%9A%A1" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -18,13 +18,13 @@
 
 ## 👨‍🔬 Sobre mim
 
-Sou pesquisador e desenvolvedor com sólida formação acadêmica e técnica, atuando na interseção entre **tecnologia**, **estatística** e **eletrônica**. Apaixonado por resolver problemas complexos com ciência e código.
+Pesquisador e desenvolvedor com formação multidisciplinar, atuando na interseção entre **tecnologia**, **estatística** e **eletrônica**. Apaixonado por resolver problemas complexos com ciência e código.
 
 - 🎓 **Doutorando** em Biometria e Estatística Aplicada
 - 🧠 **Mestre** em Informática Aplicada
 - 💻 **Graduado** em Análise e Desenvolvimento de Sistemas
 - ⚡ **Técnico** em Eletrônica
-- 🔬 Interesse em: Machine Learning, Biometria, Estatística Computacional, Sistemas Embarcados
+- 🔬 Interesses: Machine Learning, Biometria, Estatística Computacional, Sistemas Embarcados
 - 📍 Brasil
 
 ---
@@ -62,10 +62,20 @@ Sou pesquisador e desenvolvedor com sólida formação acadêmica e técnica, at
 
 ---
 
-## 🏆 Troféus GitHub
+## 📌 Repositórios em Destaque
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=IzavanCorreia&theme=tokyonight&column=7&margin-w=10" />
+  <a href="https://github.com/IzavanCorreia/DSPPUDNN-Article">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IzavanCorreia&repo=DSPPUDNN-Article&theme=tokyonight" />
+  </a>
+  <a href="https://github.com/IzavanCorreia/PESC">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IzavanCorreia&repo=PESC&theme=tokyonight" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/IzavanCorreia/InvestiDor">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IzavanCorreia&repo=InvestiDor&theme=tokyonight" />
+  </a>
 </p>
 
 ---
@@ -75,29 +85,6 @@ Sou pesquisador e desenvolvedor com sólida formação acadêmica e técnica, at
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=IzavanCorreia&theme=tokyo-night&area=true&hide_border=true" />
 </p>
-
----
-
-## 🎯 Áreas de Pesquisa & Interesse
-
-```text
-🧬 Biometria & Estatística Aplicada   ████████████████████  Doutorado
-🤖 Machine Learning & IA              ██████████████████░░  Alta
-⚡ Eletrônica & Sistemas Embarcados   ████████████████░░░░  Alta
-💻 Análise e Desenvolvimento          ███████████████░░░░░  Alta
-📊 Ciência de Dados                   ██████████████░░░░░░  Crescendo
-```
-
----
-
-## 📚 Formação Acadêmica
-
-| Grau | Curso | Status |
-|------|-------|--------|
-| 🎓 Doutorado | Biometria e Estatística Aplicada | Em andamento |
-| 🎓 Mestrado | Informática Aplicada | Concluído |
-| 🎓 Graduação | Análise e Desenvolvimento de Sistemas | Concluído |
-| 🎓 Técnico | Eletrônica | Concluído |
 
 ---
 
