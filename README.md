@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00B4D8&center=true&vCenter=true&width=750&lines=Ol%C3%A1%2C+sou+Izavan+Correia+%F0%9F%91%8B;Doutorando+em+Biometria+e+Estat%C3%ADstica+Aplicada;Mestre+em+Inform%C3%A1tica+Aplicada;Graduado+em+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;T%C3%A9cnico+em+Eletr%C3%B4nica+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00B4D8&center=true&vCenter=true&width=850&lines=Ol%C3%A1%2C+sou+Izavan+Correia+%F0%9F%91%8B;Ph.D.+Candidate+in+Biometry+and+Applied+Statistics;M.Sc.+in+Applied+Informatics;Systems+Analysis+and+Development+Graduate;Electronics+Technician" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -16,66 +16,83 @@
 
 ---
 
-## 👨‍🔬 Sobre mim
+# 👨‍🔬 Sobre Mim
 
-Pesquisador e desenvolvedor com formação multidisciplinar, atuando na interseção entre **tecnologia**, **estatística** e **eletrônica**. Apaixonado por resolver problemas complexos com ciência e código.
+Sou pesquisador e desenvolvedor com formação multidisciplinar, atuando na interseção entre **Ciência de Dados**, **Inteligência Artificial**, **Estatística Aplicada** e **Computação**.
 
-- 🎓 **Doutorando** em Biometria e Estatística Aplicada
-- 🧠 **Mestre** em Informática Aplicada
-- 💻 **Graduado** em Análise e Desenvolvimento de Sistemas
-- ⚡ **Técnico** em Eletrônica
-- 🔬 Interesses: Machine Learning, Biometria, Estatística Computacional, Sistemas Embarcados
-- 📍 Brasil
+Atualmente desenvolvo pesquisas voltadas para modelagem computacional, aprendizado de máquina e aplicações estatísticas em problemas reais, buscando integrar conhecimento científico e tecnológico para geração de soluções inovadoras.
 
 ---
 
-## 🛠️ Tecnologias & Ferramentas
+# 🎓 Formação Acadêmica
+
+- 🎓 **Doutorando em Biometria e Estatística Aplicada**
+- 🧠 **Mestre em Informática Aplicada**
+- 💻 **Graduado em Análise e Desenvolvimento de Sistemas**
+- ⚡ **Técnico em Eletrônica**
+
+---
+
+# 🔬 Áreas de Interesse
+
+- Inteligência Artificial
+- Machine Learning
+- Deep Learning
+- Ciência de Dados
+- Biometria
+- Estatística Aplicada
+- Estatística Computacional
+- Predição de Defeitos em Software
+- Computação Evolutiva
+- Sistemas Embarcados
+- Análise de Dados
+
+---
+
+# 🛠️ Tecnologias & Ferramentas
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
 </p>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
 
 ---
 
-## 📊 Estatísticas do GitHub
+# 📂 Projetos em Destaque
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=IzavanCorreia&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IzavanCorreia&layout=compact&langs_count=7&theme=tokyonight"/>
-</p>
+### 🔹 DSPPUDNN-Article
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IzavanCorreia&theme=tokyonight" alt="streak stats"/>
-</p>
+Pesquisa sobre predição de defeitos em software utilizando Deep Learning aplicada ao dataset CM1 da NASA.
 
----
+🔗 https://github.com/IzavanCorreia/DSPPUDNN-Article
 
-## 📌 Repositórios em Destaque
+### 🔹 InvestiDor
 
-<p align="center">
-  <a href="https://github.com/IzavanCorreia/DSPPUDNN-Article">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IzavanCorreia&repo=DSPPUDNN-Article&theme=tokyonight" />
-  </a>
-  <a href="https://github.com/IzavanCorreia/InvestiDor">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IzavanCorreia&repo=InvestiDor&theme=tokyonight" />
-  </a>
-</p>
+Aplicação voltada para apoio à tomada de decisões financeiras e análise de investimentos.
+
+🔗 https://github.com/IzavanCorreia/InvestiDor
+
+### 🔹 Outros Projetos
+
+Explore todos os meus repositórios:
+
+🔗 https://github.com/IzavanCorreia?tab=repositories
 
 ---
 
-## 📈 Gráfico de Atividade
+# 📈 Atividade no GitHub
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=IzavanCorreia&theme=tokyo-night&area=true&hide_border=true" />
@@ -83,27 +100,23 @@ Pesquisador e desenvolvedor com formação multidisciplinar, atuando na interse�
 
 ---
 
-## 📬 Contato
-
-<p align="center">
-  Tem algum projeto interessante ou quer trocar ideias sobre pesquisa? Me chama! 🚀
-</p>
+# 📬 Contato
 
 <p align="center">
   <a href="mailto:izavancorreia1@gmail.com">
-    <img src="https://img.shields.io/badge/izavancorreia1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/izavan-correia-120001207/">
-    <img src="https://img.shields.io/badge/Izavan%20Correia-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=IzavanCorreia&color=00b4d8&style=for-the-badge&label=Visitantes+do+perfil" />
+  <img src="https://komarev.com/ghpvc/?username=IzavanCorreia&color=00b4d8&style=for-the-badge&label=Profile+Views" />
 </p>
 
 <p align="center">
-  <i>"A ciência é o caminho mais curto entre a curiosidade e a descoberta."</i>
+  <i>"Transforming data into knowledge and knowledge into solutions."</i>
 </p>
