@@ -74,7 +74,7 @@ Atualmente desenvolvo pesquisas voltadas para modelagem computacional, aprendiza
 
 ### 🔹 DSPPUDNN-Article
 
-Pesquisa sobre predição de defeitos em software utilizando Deep Learning aplicada ao dataset CM1 da NASA.
+Repositório de dados, códigos e experimentos do estudo **"Discovering Software Parallelization Points Using Deep Neural Networks"**, focado na identificação automática de oportunidades de paralelização em código-fonte por meio de técnicas de Deep Learning.
 
 🔗 https://github.com/IzavanCorreia/DSPPUDNN-Article
 
